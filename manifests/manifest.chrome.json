@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Browser Extension Dev",
+  "version": "0.1.0",
+  "action": { "default_popup": "popup/index.html" },
+  "background": { "service_worker": "src/background/index.js" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content/index.js"]
+    }
+  ],
+  "permissions": ["storage", "activeTab", "scripting"],
+  "icons": {
+    "16": "icon16.svg",
+    "128": "icon128.svg"
+  }
+}
